@@ -1,0 +1,18 @@
+{
+  "WAR_DOMAIN": [
+    "attack", "defend", "battle", "fight", "victory", "defeat",
+    "conquer", "strategy", "enemy", "weapon", "shield", "strike"
+  ],
+  "MONEY_TIME_DOMAIN": [
+    "spend", "waste", "invest", "save", "cost", "pay", "budget",
+    "afford", "profit", "loss", "valuable", "worth"
+  ],
+  "JOURNEY_LIFE_DOMAIN": [
+    "path", "road", "step", "direction", "journey", "travel",
+    "move", "progress", "destination", "route", "walk"
+  ],
+  "HEIGHT_EMOTION_DOMAIN": [
+    "high", "low", "rise", "fall", "uplift", "down",
+    "up", "downhearted", "elevated", "deep"
+  ]
+}

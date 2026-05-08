@@ -1,0 +1,26 @@
+{
+  "ARGUMENT IS WAR": {
+    "type": "Structural",
+    "source_domain": "WAR",
+    "target_domain": "ARGUMENT",
+    "keywords": ["attack", "defend", "win", "lose", "strategy"]
+  },
+  "TIME IS MONEY": {
+    "type": "Structural",
+    "source_domain": "MONEY",
+    "target_domain": "TIME",
+    "keywords": ["spend", "save", "waste", "invest"]
+  },
+  "LIFE IS A JOURNEY": {
+    "type": "Structural",
+    "source_domain": "JOURNEY",
+    "target_domain": "LIFE",
+    "keywords": ["path", "road", "step", "direction"]
+  },
+  "HAPPY IS UP": {
+    "type": "Orientational",
+    "source_domain": "UP",
+    "target_domain": "EMOTION",
+    "keywords": ["rise", "high", "uplifted"]
+  }
+}
