@@ -1,4 +1,5 @@
 fastapi
 uvicorn
 spacy
-pydantic
+sentence-transformers
+numpy
